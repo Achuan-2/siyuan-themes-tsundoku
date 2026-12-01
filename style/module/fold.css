@@ -31,10 +31,20 @@
 }
 
 .protyle-wysiwyg [data-node-id][fold='1']:not([heading-fold="1"]):not(.li, .sb) {
-    overflow: visible !important;
     /* font-size: inherit; */
     /* line-height: inherit; */
     border-radius: 5px !important;
+}
+
+/* 嵌入块沿用思源的折叠裁剪。 */
+.protyle-wysiwyg [data-node-id][fold='1']:not([heading-fold="1"]):not(.li, .sb, [data-type='NodeBlockQueryEmbed']) {
+    overflow: visible !important;
+}
+
+/* 折叠时只保留首条嵌入结果的来源面包屑。 */
+.protyle-wysiwyg [data-node-id][fold='1']:not([heading-fold="1"])[data-type='NodeBlockQueryEmbed'] > .protyle-wysiwyg__embed ~ .protyle-wysiwyg__embed,
+.protyle-wysiwyg [data-node-id][fold='1']:not([heading-fold="1"])[data-type='NodeBlockQueryEmbed'] > .protyle-wysiwyg__embed > :not(.protyle-breadcrumb__bar) {
+    display: none;
 }
 
 .protyle-wysiwyg [data-node-id][fold='1'][data-type="NodeParagraph"]>div:first-child::after,
@@ -76,7 +86,6 @@
     text-align: left;
 }
 
-.protyle-wysiwyg [data-node-id][fold='1']:not([heading-fold="1"])[data-type='NodeBlockQueryEmbed'] div,
 .protyle-wysiwyg [data-node-id][fold='1']:not([heading-fold="1"])[data-type='NodeTable'] table tbody,
 .protyle-wysiwyg [data-node-id][fold='1']:not([heading-fold="1"])[data-type='NodeMathBlock'] div,
 .protyle-wysiwyg [data-node-id][fold='1']:not([heading-fold="1"])[data-type='NodeIFrame'] div,
