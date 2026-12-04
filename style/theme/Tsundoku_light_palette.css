@@ -1,0 +1,73 @@
+/* Light 使用这套配色，Green 仅在导出预览中沿用。 */
+:root,
+:where([data-theme-mode="light"]) .protyle-preview {
+    /* 预览界面 */
+    --b3-theme-primary: #3ca3ce;
+    --b3-theme-primary-light: #b9d7e4;
+    --b3-theme-primary-lighter: #98dbf888;
+    --b3-theme-primary-lightest: #129ad421;
+    --b3-theme-background: #fff;
+    --b3-theme-background-light: #c4d2db;
+    --b3-theme-surface: #edf0f2;
+    --b3-theme-surface-lighter: #e0e0e0;
+    --b3-theme-error: #ec8d8deb;
+    --b3-border-color: #eceded;
+    --b3-list-hover: #eaeeef;
+
+    /* 提示块和自定义颜色 */
+    --b3-card-error-color: #b93128;
+    --b3-card-error-background: #fdeaec;
+    --b3-card-warning-color: rgb(102, 60, 0);
+    --b3-card-warning-background: #fce4d2;
+    --b3-card-info-color: rgb(13, 60, 97);
+    --b3-card-info-background: #F0F4F9;
+    --b3-card-success-color: rgb(30, 70, 32);
+    --b3-card-success-background: #e5fae5;
+    --b3-font-color5: #878484;
+    --b3-font-color6: #3fada5;
+    --b3-font-color7: #faad14;
+    --b3-font-color13: #fff;
+    --b3-font-background1: #FEDADE;
+    --b3-font-background2: #fce4d2;
+    --b3-font-background3: #F0F4F9;
+    --b3-font-background4: #e5fae5;
+    --b3-font-background13: #202124;
+
+    /* 代码和行内元素 */
+    --b3-protyle-code-background: #f6f8fa;
+    --b3-protyle-inline-s-color: #9ba0ad;
+    --b3-protyle-inline-link-color: #3375ab;
+    --b3-protyle-inline-link-hover-color: #2094f3;
+    --b3-protyle-inline-mark-background: #C9EDD1;
+    --b3-protyle-inline-tag-background: #70b3ca;
+    --b3-protyle-inline-tag-color: #fff;
+    --b3-protyle-inline-code-color: #3779b3;
+    --b3-protyle-inline-code-background: #F3F4F4;
+    --custom-link-bottom-color: #3375ab;
+
+    /* 表格 */
+    --b3-table-border-color: #d1d3d6;
+    --b3-table-th-color: #e9ecee;
+    --b3-table-trn-color: #fff;
+    --b3-table-tr2n-color: var(--b3-theme-background);
+
+    /* 标题和引述 */
+    --custom-h1-color: rgba(15, 76, 129, 1);
+    --custom-h2-color: #083256;
+    --custom-h2-border-color: #dfe0e1;
+    --custom-h3-color: rgba(15, 76, 129, 1);
+    --custom-h4-color: #1c849e;
+    --custom-h5-color: #2884c2;
+    --custom-h6-color: #6b8ba8;
+    --custom-blockquote-border-color: #e8e8e8;
+    --custom-blockquote-background-color: #eaf7ff59;
+}
+
+:where([data-theme-mode="light"]) .protyle-preview {
+    --b3-parent-background: var(--b3-theme-background);
+    -webkit-tap-highlight-color: var(--b3-list-hover);
+}
+
+:where(.protyle-preview) .b3-typography .code-block {
+    background-color: var(--b3-protyle-code-background);
+}

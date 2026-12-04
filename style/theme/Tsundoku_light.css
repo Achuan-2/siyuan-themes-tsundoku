@@ -1,21 +1,11 @@
 /* Tsundoku 特殊调整的样式放这里，通用的就放theme.css里就好 */
+@import url("Tsundoku_light_palette.css");
+
 :root {
     /* 主色 */
     --b3-body-background: #c3cfd6a9;
-    /* 高亮 */
-    /* --b3-theme-primary: #4285f4; */
-    /* 菜单高亮、样式高亮、错误提示，确定删除 */
-    --b3-theme-primary: #3ca3ce;
-    --b3-theme-primary-light: #b9d7e4;
-    --b3-theme-primary-lighter: #98dbf888;
-    --b3-theme-primary-lightest: #129ad421;
     /* 订阅黄 */
     --b3-theme-secondary: #faad14;
-    --b3-theme-background: #fff;
-    --b3-theme-background-light: #c4d2db;
-    /* 面包屑和标签页 */
-    --b3-theme-surface: #edf0f2;
-    --b3-theme-error: #ec8d8deb;
 
     /* 文字颜色 */
     --b3-theme-on-primary: #fff;
@@ -31,17 +21,10 @@
     --b3-toolbar-blur-background: #d7dfe4;
     --b3-toolbar-color: #5f6368;
     --b3-toolbar-hover: #c4d2db;
-    /* 线条 */
-    /* --b3-border-color: #dfe0e1; */
-    --b3-border-color: #eceded;
-
     /* 滚动条 m */
     /* --b3-scroll-color: rgba(0, 0, 0, .2); */
     --b3-scroll-color: rgba(5, 50, 80, 0.2);
 
-    /* 列表 */
-    /* --b3-list-hover: rgba(0, 0, 0, 0.05); */
-    --b3-list-hover: #eaeeef;
     /* 页签 */
     --b3-tab-background: #e7edf0;
     --b3-tab-background-hover: #dee4e8;
@@ -53,34 +36,17 @@
     --b3-tooltips-second-color: #fff;
     --b3-tooltips-shadow: 0 2px 8px rgba(0, 0, 0, .1);
 
-    /* 卡片背景 */
-    --b3-card-error-color: #b93128;
-    --b3-card-error-background: #fdeaec;
-    --b3-card-warning-color: rgb(102, 60, 0);
-    --b3-card-warning-background: #fce4d2;
-    --b3-card-info-color: rgb(13, 60, 97);
-    --b3-card-info-background: #F0F4F9;
-    --b3-card-success-color: rgb(30, 70, 32);
-    --b3-card-success-background: #e5fae5;
     /* 自定义文字 */
     --b3-font-color1: #ff1100;
     --b3-font-color2: #f1781c;
     --b3-font-color3: #2183ce;
     --b3-font-color4: #11ad81;
-    --b3-font-color5: #878484;
-    --b3-font-color6: #3fada5;
-    --b3-font-color7: #faad14;
     --b3-font-color8: #a3431f;
     --b3-font-color9: #596ab7;
     --b3-font-color10: #944194;
     --b3-font-color11: #d447c5;
     --b3-font-color12: #ee2e68;
-    --b3-font-color13: #fff;
     --b3-font-color14: #6d7c11;
-    --b3-font-background1: #FEDADE;
-    --b3-font-background2: #fce4d2;
-    --b3-font-background3: #F0F4F9;
-    --b3-font-background4: #e5fae5;
     --b3-font-background5: #e2e3e4;
     --b3-font-background6: #d8faff;
     --b3-font-background7: #fef7d2;
@@ -89,7 +55,6 @@
     --b3-font-background10: #e5daff;
     --b3-font-background11: #f5c7f0;
     --b3-font-background12: #FFD8E4;
-    --b3-font-background13: #202124;
     --b3-font-background14: #f3f5e7;
     /* PDF */
     --b3-pdf-sidebar-width: 200px;
@@ -144,29 +109,13 @@
     --b3-protyle-search-border-color: #f2e680;
     --b3-protyle-search-current-background: #a5d3fe;
 
-    /* 代码块背景 m */
-    --b3-protyle-code-background: #f6f8fa;
-
     /* 所见即所得行内元素颜色 */
     --b3-protyle-inline-strong-color: #202124;
     --b3-protyle-inline-em-color: #202124;
-    --b3-protyle-inline-s-color: #9ba0ad;
-    --b3-protyle-inline-link-color: #3375ab;
-    --b3-protyle-inline-link-hover-color: #2094f3;
-    --b3-protyle-inline-mark-background: #C9EDD1;
     --b3-protyle-inline-mark-color: #202124;
-    --b3-protyle-inline-tag-background: #70b3ca;
-    --b3-protyle-inline-tag-color: #fff;
-    --b3-protyle-inline-code-color: #3779b3;
-    --b3-protyle-inline-code-background: #F3F4F4;
     --b3-protyle-inline-blockref-color: #0e7a88;
     --b3-protyle-inline-blockref-hover-color: #ff398b;
 
-    /* 表格背景设置 */
-    --b3-table-border-color: #d1d3d6;
-    --b3-table-th-color: #e9ecee;
-    --b3-table-trn-color: #fff;
-    --b3-table-tr2n-color: var(--b3-theme-background);
     /* 高亮 */
     --b3-menu-highlight-color: #068eb8;
     --b3-menu-highlight-focus-color: #34495e;
@@ -176,18 +125,7 @@
     --custom-tab-hover-background: #76878d38;
     --custom-tab-border: #d3dae27c;
     --custom-tab-focus-top-border: #435f6b;
-    /* 各级标题颜色 */
-    --custom-h2-border-color: #dfe0e1;
-    --custom-h1-color: rgba(15, 76, 129, 1);
-    --custom-h2-color: #083256;
-    --custom-h3-color: rgba(15, 76, 129, 1);
-    --custom-h4-color: #1c849e;
-    --custom-h5-color: #2884c2;
-    --custom-h6-color: #6b8ba8;
-    --custom-blockquote-border-color: #e8e8e8;
-    --custom-blockquote-background-color: #eaf7ff59;
     --custom-tag-hover-color: #559898;
-    --custom-link-bottom-color: #3375ab;
 }
 
 
@@ -284,8 +222,8 @@
     background: #ECF1F4;
 }
 
-/* 导出代码块 */
-.b3-typography .code-block {
+/* 独立预览中的代码块 */
+.b3-typography:where(:not(.protyle-preview *)) .code-block {
     background-color: #F6F8FA;
 }
 

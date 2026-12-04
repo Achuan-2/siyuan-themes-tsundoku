@@ -1,3 +1,5 @@
+@import url("Tsundoku_light_palette.css");
+
 :root {
     /* 主色 */
     --b3-body-background: #b6cfbb;
@@ -197,12 +199,11 @@
     --custom-link-bottom-color: #4576a1;
 }
 
-.render-node[data-subtype='graphviz'] .graph > polygon {
+.render-node[data-subtype='graphviz'] .graph > polygon:where(:not(.protyle-preview *)) {
     fill: transparent;
 }
 /* 背景纸张纹理 */
 .protyle,
-.protyle-preview,
 .block__popover>.block__icons,
 .layout-tab-container .block__icons .layout-tab-bar,
 .layout__center,
@@ -216,10 +217,10 @@
 .b3-card__actions,
 .config-account__center--text,
 .protyle-wysiwyg [data-node-id] span[data-type='tag'],
-div[style*="background-color: var"],
-span[data-type="strong"][style*="background-color: var"],
+div[style*="background-color: var"]:where(:not(.protyle-preview *)),
+span[data-type="strong"][style*="background-color: var"]:where(:not(.protyle-preview *)),
 .protyle-toolbar,
-span[data-type="mark"],
+span[data-type="mark"]:where(:not(.protyle-preview *)),
 .emojis,
 .vis-network,
 .layout__empty,
@@ -230,7 +231,7 @@ span[data-type="mark"],
 .textLayer,
 .block__content,
 .config__tab-container,
-::-webkit-scrollbar-thumb {
+:where(:not(.protyle-preview, .protyle-preview *))::-webkit-scrollbar-thumb {
     background-image: url('/appearance/themes/Tsundoku/src/background/paper.png');
 }
 .b3-dialog__container {
@@ -267,7 +268,7 @@ div[style='background-color: var(--b3-font-background13);'] {
 /* 设置纹理背景 */
 
 .protyle-wysiwyg table tr th,
-.b3-typography table tr th {
+.b3-typography:where(:not(.protyle-preview *)) table tr th {
     background-image: url('/appearance/themes/Tsundoku/src/background/paper.png');
 }
 
@@ -294,8 +295,8 @@ div[style='background-color: var(--b3-font-background13);'] {
 }
 
 /* 行内代码 */
-.b3-typography code:not(.hljs),
-.b3-typography span[data-type~='code'],
+.b3-typography:where(:not(.protyle-preview *)) code:not(.hljs),
+.b3-typography:where(:not(.protyle-preview *)) span[data-type~='code'],
 .protyle-wysiwyg code:not(.hljs),
 .protyle-wysiwyg span[data-type~='code'] {
     position: relative;
@@ -315,7 +316,7 @@ div[style='background-color: var(--b3-font-background13);'] {
     margin: 0px 0px 0px 0px;
 }
 
-.b3-typography ul li.protyle-task::before {
+.b3-typography:where(:not(.protyle-preview *)) ul li.protyle-task::before {
     margin: 2px 2px 0px -2px;
 }
 
@@ -346,7 +347,7 @@ div[style='background-color: var(--b3-font-background13);'] {
     color: #479675;
 }
 /* ---------------------复选框（待办事项）Start------------------------------------------------ */
-.b3-typography .protyle-task input {
+.b3-typography:where(:not(.protyle-preview *)) .protyle-task input {
     opacity: 0;
 }
 
@@ -361,7 +362,7 @@ div[style='background-color: var(--b3-font-background13);'] {
 
 /* 复选框样式 */
 .protyle-wysiwyg .protyle-action--task:before,
-.b3-typography .protyle-task:before {
+.b3-typography:where(:not(.protyle-preview *)) .protyle-task:before {
     content: '';
     position: absolute;
     display: inline-block;
@@ -376,14 +377,14 @@ div[style='background-color: var(--b3-font-background13);'] {
     font-size: 0.8em;
 }
 
-.b3-typography .protyle-task:before {
+.b3-typography:where(:not(.protyle-preview *)) .protyle-task:before {
     left: -1.2em;
     top: 0.5em;
 }
 
 /* 复选框选中 */
 .protyle-task--done > .protyle-action--task:before,
-.b3-typography .protyle-task--done:before {
+.b3-typography:where(:not(.protyle-preview *)) .protyle-task--done:before {
     content: '\2713';
     font-size: 0.8em;
     font-weight: bold;
@@ -413,12 +414,12 @@ div[data-subtype='t'][data-type='NodeList'] {
 }
 
 /* 调整透明度 */
-.protyle-task--done {
+.protyle-task--done:where(:not(.protyle-preview *)) {
     opacity: 1;
     transition: opacity 0.5s ease-in-out;
 }
 
-.protyle-task--done .protyle-task--done {
+.protyle-task--done .protyle-task--done:where(:not(.protyle-preview *)) {
     opacity: 1;
     transition: opacity 0.5s ease-in-out;
 }
@@ -579,19 +580,6 @@ div[data-subtype='t'][data-type='NodeList'] {
 
 /* ----------------------------标签页、页签样式 END----------------------------------------- */
 
-.protyle-preview__action {
-    text-align: center;
-    padding: 10px;
-    background-color: transparent;
-}
-.protyle-preview__action button {
-    background-color: transparent;
-}
-.protyle-preview__action button.protyle-preview__action--current,
-.protyle-preview__action button:hover {
-    background-color: transparent;
-}
-
 /* 光标选中文本样式 */
 .protyle-wysiwyg ::selection {
     background-color: rgba(70, 126, 211, 0.245);
@@ -614,7 +602,7 @@ div[data-subtype='t'][data-type='NodeList'] {
 }
 
 /* 调整kbd标签 */
-.b3-typography kbd,
+.b3-typography:where(:not(.protyle-preview *)) kbd,
 .protyle-wysiwyg kbd,
 .protyle-wysiwyg span[data-type~='kbd'] {
     display: inline-flex;
@@ -739,13 +727,13 @@ div[data-subtype='t'][data-type='NodeList'] {
     height: 10px;
     visibility: visible;
 } */
-.b3-typography hr {
+.b3-typography:where(:not(.protyle-preview *)) hr {
     display: block;
     position: relative;
     height: 13px;
     overflow: visible;
 }
-.b3-typography hr::after {
+.b3-typography:where(:not(.protyle-preview *)) hr::after {
     content: '\2735';
     display: inline-block;
     position: absolute;
@@ -759,19 +747,19 @@ div[data-subtype='t'][data-type='NodeList'] {
     background-color: #c1c28fa3;
 }
 /* 滚动条 */
-::-webkit-scrollbar-thumb {
+:where(:not(.protyle-preview, .protyle-preview *))::-webkit-scrollbar-thumb {
     background-color: #bbd5be;
     background-image: none;
     border: none;
 }
-::-webkit-scrollbar-thumb {
+:where(:not(.protyle-preview, .protyle-preview *))::-webkit-scrollbar-thumb {
     border-radius: 0px;
     -webkit-box-shadow: inset 0 0 10px 10px #bbd5be;
     box-shadow: inset 0 0 10px 10px #bbd5be;
     background: unset;
     border-left: solid 4px transparent;
 }
-::-webkit-scrollbar-thumb:hover {
+:where(:not(.protyle-preview, .protyle-preview *))::-webkit-scrollbar-thumb:hover {
     border-radius: 0px;
     -webkit-box-shadow: inset 0 0 10px 10px #bbd5be;
     box-shadow: inset 0 0 10px 10px #bbd5be;
@@ -808,7 +796,7 @@ div[data-subtype='t'][data-type='NodeList'] {
 }
 
 /* 设置备注样式 */
-.b3-typography span[data-type~='inline-memo'],
+.b3-typography:where(:not(.protyle-preview *)) span[data-type~='inline-memo'],
 .protyle-wysiwyg span[data-type~='inline-memo'] {
     background-color: transparent;
     border-bottom: 3px solid var(--b3-font-color1);
@@ -841,7 +829,7 @@ div[data-subtype='t'][data-type='NodeList'] {
 /* 三级标题样式 */
 
 .protyle-wysiwyg [data-node-id].h3,
-.b3-typography h3 {
+.b3-typography:where(:not(.protyle-preview *)) h3 {
     /* ⚙三级标题基本样式 */
     font-size: 1.35em !important;
     color: var(--custom-h3-color) !important;
@@ -852,7 +840,7 @@ div[data-subtype='t'][data-type='NodeList'] {
 
 /* 四级标题样式 */
 .protyle-wysiwyg [data-node-id].h4,
-.b3-typography h4 {
+.b3-typography:where(:not(.protyle-preview *)) h4 {
     font-size: 1.2em !important;
     /* color: var(--custom-h4-color); */
     color: var(--b3-card-success-color);
@@ -861,7 +849,7 @@ div[data-subtype='t'][data-type='NodeList'] {
 }
 /* 五级标题样式 */
 .protyle-wysiwyg [data-node-id].h5,
-.b3-typography h5 {
+.b3-typography:where(:not(.protyle-preview *)) h5 {
     font-size: 1.1em !important;
     color: var(--custom-h5-color);
     /* background-color: #bec6e891; */
@@ -877,7 +865,7 @@ div[data-subtype='t'][data-type='NodeList'] {
     box-shadow: none;
 }
 
-span[data-type='av-add-more'] {
+span[data-type='av-add-more']:where(:not(.protyle-preview *)) {
     background-color: #8caf94;
     color: #fff;
 }
@@ -888,12 +876,12 @@ span[data-type='av-add-more'] {
     border-color: #96a198;
 } */
 
-.av__row--header {
+.av__row--header:where(:not(.protyle-preview *)) {
     background-color: var(--b3-theme-background);
     background-image: url('/appearance/themes/Tsundoku/src/background/paper.png');
 }
 /* 引述块 */
-.b3-typography blockquote,
+.b3-typography:where(:not(.protyle-preview *)) blockquote,
 .protyle-wysiwyg [data-node-id].bq:not([style*='background-color']) {
     background-image: url('/appearance/themes/Tsundoku/src/background/paper.png');
 }
@@ -934,7 +922,6 @@ html[data-theme-mode=light] .av__panel .b3-menu__item[draggable=true] {
 
 /* 绿色主题：关闭背景纸张纹理 */
 html.tsundoku-paper-texture-off .protyle,
-html.tsundoku-paper-texture-off .protyle-preview,
 html.tsundoku-paper-texture-off .block__popover>.block__icons,
 html.tsundoku-paper-texture-off .layout-tab-container .block__icons .layout-tab-bar,
 html.tsundoku-paper-texture-off .layout__center,
@@ -948,10 +935,10 @@ html.tsundoku-paper-texture-off .b3-card__info,
 html.tsundoku-paper-texture-off .b3-card__actions,
 html.tsundoku-paper-texture-off .config-account__center--text,
 html.tsundoku-paper-texture-off .protyle-wysiwyg [data-node-id] span[data-type='tag'],
-html.tsundoku-paper-texture-off div[style*="background-color: var"],
-html.tsundoku-paper-texture-off span[data-type="strong"][style*="background-color: var"],
+html.tsundoku-paper-texture-off div[style*="background-color: var"]:where(:not(.protyle-preview *)),
+html.tsundoku-paper-texture-off span[data-type="strong"][style*="background-color: var"]:where(:not(.protyle-preview *)),
 html.tsundoku-paper-texture-off .protyle-toolbar,
-html.tsundoku-paper-texture-off span[data-type="mark"],
+html.tsundoku-paper-texture-off span[data-type="mark"]:where(:not(.protyle-preview *)),
 html.tsundoku-paper-texture-off .emojis,
 html.tsundoku-paper-texture-off .vis-network,
 html.tsundoku-paper-texture-off .layout__empty,
@@ -963,15 +950,15 @@ html.tsundoku-paper-texture-off .textLayer,
 html.tsundoku-paper-texture-off .block__content,
 html.tsundoku-paper-texture-off .config__tab-container,
 html.tsundoku-paper-texture-off::-webkit-scrollbar-thumb,
-html.tsundoku-paper-texture-off ::-webkit-scrollbar-thumb,
+html.tsundoku-paper-texture-off :where(:not(.protyle-preview, .protyle-preview *))::-webkit-scrollbar-thumb,
 html.tsundoku-paper-texture-off .protyle-wysiwyg table tr th,
-html.tsundoku-paper-texture-off .b3-typography table tr th,
-html.tsundoku-paper-texture-off .b3-typography code:not(.hljs),
-html.tsundoku-paper-texture-off .b3-typography span[data-type~='code'],
+html.tsundoku-paper-texture-off .b3-typography:where(:not(.protyle-preview *)) table tr th,
+html.tsundoku-paper-texture-off .b3-typography:where(:not(.protyle-preview *)) code:not(.hljs),
+html.tsundoku-paper-texture-off .b3-typography:where(:not(.protyle-preview *)) span[data-type~='code'],
 html.tsundoku-paper-texture-off .protyle-wysiwyg span[data-type~='code'],
 html.tsundoku-paper-texture-off .file-tree,
-html.tsundoku-paper-texture-off .av__row--header,
-html.tsundoku-paper-texture-off .b3-typography blockquote,
+html.tsundoku-paper-texture-off .av__row--header:where(:not(.protyle-preview *)),
+html.tsundoku-paper-texture-off .b3-typography:where(:not(.protyle-preview *)) blockquote,
 html.tsundoku-paper-texture-off .protyle-wysiwyg [data-node-id].bq:not([style*='background-color']) {
     background-image: none !important;
 }
