@@ -241,6 +241,13 @@ body {
 
 
 
+/* 思源 3.9.1 起使用独立的停靠面板背景变量，沿用各配色的原有底色。 */
+.layout__dockl,
+.layout__dockr,
+.layout__dockb {
+    --b3-sidebar-background: var(--b3-theme-background);
+}
+
 /* Optimize the style of closed notebooks */
 .file-tree__close>li {
     opacity: 0.6;
