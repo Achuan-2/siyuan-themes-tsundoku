@@ -40,6 +40,8 @@
 }
 
 :root {
+    /* 停靠面板、移动端侧栏和设置导航底色 */
+    --b3-sidebar-background: var(--b3-theme-background);
 
     /* 卡片背景 */
     --b3-card-error-color: #b93128;
@@ -247,13 +249,6 @@ body {
 }
 
 
-
-/* 思源 3.9.1 起使用独立的停靠面板背景变量，沿用各配色的原有底色。 */
-.layout__dockl,
-.layout__dockr,
-.layout__dockb {
-    --b3-sidebar-background: var(--b3-theme-background);
-}
 
 /* Optimize the style of closed notebooks */
 .file-tree__close>li {
