@@ -32,6 +32,13 @@
 @import url('style/module/ctrlp.css');
 /* 引述块引号样式 */
 @import url('style/module/blockquote-quote.css');
+
+/* 按钮底色跟随当前配色，包括使用 Light 配色的导出预览。 */
+:root,
+:where([data-theme-mode="light"]) .protyle-preview {
+    --b3-button-background: var(--b3-theme-primary);
+}
+
 :root {
 
     /* 卡片背景 */
@@ -568,11 +575,7 @@ body>div.b3-dialog--open>div>div.b3-dialog__container>div:nth-child(3)>div>div.f
     /* font-weight: 600; */
 }
 
-/* 主按钮、文字按钮和描边按钮沿用主题主色。 */
-.b3-button--primary {
-    --b3-button-background: var(--b3-theme-primary);
-}
-
+/* 文字和描边按钮沿用主题主色。 */
 .b3-button--text,
 .b3-button--outline {
     --b3-theme-primary-text: var(--b3-theme-primary);
