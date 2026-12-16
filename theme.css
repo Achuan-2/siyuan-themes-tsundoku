@@ -568,7 +568,11 @@ body>div.b3-dialog--open>div>div.b3-dialog__container>div:nth-child(3)>div>div.f
     /* font-weight: 600; */
 }
 
-/* 文字和描边按钮沿用主题主色，兼容思源 3.9.1 的取色规则。 */
+/* 主按钮、文字按钮和描边按钮沿用主题主色。 */
+.b3-button--primary {
+    --b3-button-background: var(--b3-theme-primary);
+}
+
 .b3-button--text,
 .b3-button--outline {
     --b3-theme-primary-text: var(--b3-theme-primary);
