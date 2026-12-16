@@ -568,6 +568,12 @@ body>div.b3-dialog--open>div>div.b3-dialog__container>div:nth-child(3)>div>div.f
     /* font-weight: 600; */
 }
 
+/* 文字按钮沿用主题主色，兼容思源 3.9.1 两种取色方式。 */
+.b3-button--text {
+    --b3-button-text-color: var(--b3-theme-primary);
+    --b3-theme-primary-text: var(--b3-theme-primary);
+}
+
 /* 创建文件按钮 */
 /* .b3-button--text,
 .b3-button--cancel,
