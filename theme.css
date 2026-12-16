@@ -568,10 +568,20 @@ body>div.b3-dialog--open>div>div.b3-dialog__container>div:nth-child(3)>div>div.f
     /* font-weight: 600; */
 }
 
-/* 文字按钮沿用主题主色，兼容思源 3.9.1 两种取色方式。 */
+/* 文字和描边按钮沿用主题主色，兼容思源 3.9.1 的取色规则。 */
+.b3-button--text,
+.b3-button--outline {
+    --b3-theme-primary-text: var(--b3-theme-primary);
+}
+
 .b3-button--text {
     --b3-button-text-color: var(--b3-theme-primary);
-    --b3-theme-primary-text: var(--b3-theme-primary);
+}
+
+.b3-button--outline {
+    --b3-button-outline-color: var(--b3-theme-primary);
+    --b3-button-outline-shadow: inset 0 0 0 0.6px currentColor;
+    --b3-button-outline-hover-shadow: inset 0 0 0 1px currentColor;
 }
 
 /* 创建文件按钮 */
