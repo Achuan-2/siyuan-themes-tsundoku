@@ -42,6 +42,7 @@
 :root {
     /* 停靠面板、移动端侧栏和设置导航底色 */
     --b3-sidebar-background: var(--b3-theme-background);
+    --b3-theme-primary-text: var(--b3-theme-primary);
 
     /* 卡片背景 */
     --b3-card-error-color: #b93128;
